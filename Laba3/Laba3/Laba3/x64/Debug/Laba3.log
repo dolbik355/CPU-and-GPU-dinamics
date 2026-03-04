@@ -1,0 +1,16 @@
+﻿  Compiling CUDA source file main.cu...
+  
+  D:\Labi\RV\Laba3\Laba3\Laba3>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\bin\nvcc.exe" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid -allow-unsupported-compiler -g  -D_DEBUG -D_CONSOLE -D_UNICODE -DUNICODE -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc145.pdb" -o D:\Labi\RV\Laba3\Laba3\Laba3\x64\Debug\main.cu.obj "D:\Labi\RV\Laba3\Laba3\Laba3\main.cu" 
+D:\Labi\RV\Laba3\Laba3\Laba3\main.cu(262): warning #177-D: variable "time_memcpy_h2d" was declared but never referenced
+        float time_memcpy_h2d = 0, time_kernel_total = 0, time_memcpy_d2h = 0;
+              ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+D:\Labi\RV\Laba3\Laba3\Laba3\main.cu(262): warning #177-D: variable "time_memcpy_d2h" was declared but never referenced
+        float time_memcpy_h2d = 0, time_kernel_total = 0, time_memcpy_d2h = 0;
+                                                          ^
+  
+  main.cu
+  tmpxft_00000d18_00000000-7_main.cudafe1.cpp
+  Laba3.vcxproj -> D:\Labi\RV\Laba3\Laba3\x64\Debug\Laba3.exe

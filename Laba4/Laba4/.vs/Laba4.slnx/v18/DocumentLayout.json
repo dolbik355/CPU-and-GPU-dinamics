@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Labi\\RV\\Laba4\\Laba4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EA7147-18B5-4195-8081-243BE54C6AF3}|Laba4\\Laba4.vcxproj|D:\\Labi\\RV\\Laba4\\Laba4\\Laba4\\main.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2EA7147-18B5-4195-8081-243BE54C6AF3}|Laba4\\Laba4.vcxproj|solutionrelative:Laba4\\main.cu||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cu",
+              "DocumentMoniker": "D:\\Labi\\RV\\Laba4\\Laba4\\Laba4\\main.cu",
+              "RelativeDocumentMoniker": "Laba4\\main.cu",
+              "ToolTip": "D:\\Labi\\RV\\Laba4\\Laba4\\Laba4\\main.cu",
+              "RelativeToolTip": "Laba4\\main.cu",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAwwBwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-25T18:24:15.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
